@@ -1,9 +1,94 @@
 {
   "schemaVersion": 1,
   "sets": {
+    "2026-12-07": {
+      "day": "2026-12-07",
+      "updatedAt": "2026-12-05T22:27:28.930Z",
+      "words": [
+        {
+          "word": "vacancy",
+          "meaning": "職缺",
+          "pos": "noun",
+          "example": "There is a vacancy in the sales department.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "warranty",
+          "meaning": "保固",
+          "pos": "noun",
+          "example": "The device comes with a two-year warranty.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "authorize",
+          "meaning": "授權",
+          "pos": "verb",
+          "example": "Only a manager can authorize the payment.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "capacity",
+          "meaning": "容量；能力",
+          "pos": "noun",
+          "example": "The factory is operating at full capacity.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "distribute",
+          "meaning": "分發",
+          "pos": "verb",
+          "example": "Please distribute these documents before the meeting.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "evaluate",
+          "meaning": "評量",
+          "pos": "verb",
+          "example": "We evaluate employee performance every year.",
+          "source": "TOEIC-style · original example"
+        }
+      ],
+      "news": [
+        {
+          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 21:14:42 GMT"
+        },
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 05 Dec 2026 02:34:15 GMT"
+        },
+        {
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 14:59:42 GMT"
+        },
+        {
+          "title": "Wall Street to launch all-night share trading",
+          "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 13:26:00 GMT"
+        },
+        {
+          "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 12:17:21 GMT"
+        },
+        {
+          "title": "Why people see totally different social media comments",
+          "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 00:14:54 GMT"
+        }
+      ],
+      "newsOk": true,
+      "dictionaryOk": false,
+      "officialOk": false,
+      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
+      "scheduled": true
+    },
     "2026-12-06": {
       "day": "2026-12-06",
-      "updatedAt": "2026-12-04T22:43:02.634Z",
+      "updatedAt": "2026-12-05T22:27:28.929Z",
       "words": [
         {
           "word": "participate",
@@ -57,7 +142,7 @@
         {
           "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 04 Dec 2026 21:13:36 GMT"
+          "published": "Sat, 05 Dec 2026 02:34:15 GMT"
         },
         {
           "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
@@ -2635,92 +2720,7 @@
       "officialOk": false,
       "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
       "scheduled": true
-    },
-    "2026-11-05": {
-      "day": "2026-11-05",
-      "updatedAt": "2026-11-04T21:28:17.951Z",
-      "words": [
-        {
-          "word": "proposal",
-          "meaning": "提案",
-          "pos": "noun",
-          "example": "The committee will review your proposal.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "inventory",
-          "meaning": "庫存",
-          "pos": "noun",
-          "example": "We check our inventory every Monday.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "available",
-          "meaning": "可用的",
-          "pos": "adjective",
-          "example": "A meeting room is available on the third floor.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "expand",
-          "meaning": "擴展",
-          "pos": "verb",
-          "example": "The retailer plans to expand into new markets.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "invoice",
-          "meaning": "發票；請款單",
-          "pos": "noun",
-          "example": "Please attach the invoice to your email.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "colleague",
-          "meaning": "同事",
-          "pos": "noun",
-          "example": "My colleague helped me prepare the presentation.",
-          "source": "TOEIC-style · original example"
-        }
-      ],
-      "news": [
-        {
-          "title": "Elon Musk's millions fail to deliver Texas for the Republicans in fierce midterms",
-          "url": "https://www.bbc.co.uk/news/articles/cv8ez3p3ge5ko?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 04 Nov 2026 15:51:37 GMT"
-        },
-        {
-          "title": "Poundland owner in crunch talks as retailer's collapse looms",
-          "url": "https://www.bbc.co.uk/news/articles/ck240mm3e42do?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 04 Nov 2026 19:44:46 GMT"
-        },
-        {
-          "title": "UK and EU agree draft deal to scrap Brexit red tape over food exports",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3grwre9xdo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 03 Nov 2026 20:53:03 GMT"
-        },
-        {
-          "title": "Kellogg's admits snap, crackle and pop is quieter after uproar over Rice Krispies recipe change",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg0y44ym7vo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 04 Nov 2026 19:38:53 GMT"
-        },
-        {
-          "title": "Binance says fake job interviews used as part of $6.3bn crypto hack",
-          "url": "https://www.bbc.co.uk/news/articles/ck5ynwz9gy67o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 03 Nov 2026 16:19:29 GMT"
-        },
-        {
-          "title": "Graduates are managing AI - but are they learning much else?",
-          "url": "https://www.bbc.co.uk/news/articles/c820vz6wyp65o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 04 Nov 2026 00:04:35 GMT"
-        }
-      ],
-      "newsOk": true,
-      "dictionaryOk": false,
-      "officialOk": false,
-      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
-      "scheduled": true
     }
   },
-  "updatedAt": "2026-12-04T22:43:02.634Z"
+  "updatedAt": "2026-12-05T22:27:28.930Z"
 }
