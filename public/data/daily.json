@@ -1,9 +1,94 @@
 {
   "schemaVersion": 1,
   "sets": {
+    "2026-12-08": {
+      "day": "2026-12-08",
+      "updatedAt": "2026-12-06T22:28:02.787Z",
+      "words": [
+        {
+          "word": "flexible",
+          "meaning": "彈性的",
+          "pos": "adjective",
+          "example": "We offer flexible working hours.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "growth",
+          "meaning": "成長",
+          "pos": "noun",
+          "example": "The report forecasts steady growth.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "inspect",
+          "meaning": "檢查",
+          "pos": "verb",
+          "example": "Staff inspect all products before shipping.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "mandatory",
+          "meaning": "強制的",
+          "pos": "adjective",
+          "example": "Safety training is mandatory for new staff.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "outstanding",
+          "meaning": "未付的；傑出的",
+          "pos": "adjective",
+          "example": "Please pay the outstanding balance.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "postpone",
+          "meaning": "延後",
+          "pos": "verb",
+          "example": "We may postpone the meeting until Thursday.",
+          "source": "TOEIC-style · original example"
+        }
+      ],
+      "news": [
+        {
+          "title": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 14:43:37 GMT"
+        },
+        {
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 01:04:36 GMT"
+        },
+        {
+          "title": "Do you need a back-up bank account? Why millions of people already have one",
+          "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 00:57:49 GMT"
+        },
+        {
+          "title": "Two British men freed after 18 years in Dubai prison",
+          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 11:04:08 GMT"
+        },
+        {
+          "title": "Wall Street to launch all-night share trading",
+          "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 04 Dec 2026 13:26:00 GMT"
+        },
+        {
+          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 05 Dec 2026 01:32:28 GMT"
+        }
+      ],
+      "newsOk": true,
+      "dictionaryOk": false,
+      "officialOk": false,
+      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
+      "scheduled": true
+    },
     "2026-12-07": {
       "day": "2026-12-07",
-      "updatedAt": "2026-12-05T22:27:28.930Z",
+      "updatedAt": "2026-12-06T22:28:02.786Z",
       "words": [
         {
           "word": "vacancy",
@@ -50,19 +135,24 @@
       ],
       "news": [
         {
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 04 Dec 2026 21:14:42 GMT"
+          "title": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 14:43:37 GMT"
         },
         {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 05 Dec 2026 02:34:15 GMT"
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 01:04:36 GMT"
         },
         {
-          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 04 Dec 2026 14:59:42 GMT"
+          "title": "Do you need a back-up bank account? Why millions of people already have one",
+          "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 00:57:49 GMT"
+        },
+        {
+          "title": "Two British men freed after 18 years in Dubai prison",
+          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 06 Dec 2026 11:04:08 GMT"
         },
         {
           "title": "Wall Street to launch all-night share trading",
@@ -70,14 +160,9 @@
           "published": "Fri, 04 Dec 2026 13:26:00 GMT"
         },
         {
-          "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 04 Dec 2026 12:17:21 GMT"
-        },
-        {
-          "title": "Why people see totally different social media comments",
-          "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 04 Dec 2026 00:14:54 GMT"
+          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 05 Dec 2026 01:32:28 GMT"
         }
       ],
       "newsOk": true,
@@ -2635,92 +2720,7 @@
       "officialOk": false,
       "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
       "scheduled": true
-    },
-    "2026-11-06": {
-      "day": "2026-11-06",
-      "updatedAt": "2026-11-05T21:33:23.796Z",
-      "words": [
-        {
-          "word": "implement",
-          "meaning": "實施",
-          "pos": "verb",
-          "example": "We will implement the new policy next month.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "budget",
-          "meaning": "預算",
-          "pos": "noun",
-          "example": "The project must stay within its budget.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "requirement",
-          "meaning": "要求",
-          "pos": "noun",
-          "example": "Experience is an important requirement for this role.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "purchase",
-          "meaning": "購買",
-          "pos": "verb",
-          "example": "You can purchase tickets online.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "schedule",
-          "meaning": "時程",
-          "pos": "noun",
-          "example": "The updated schedule is on the notice board.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "resolve",
-          "meaning": "解決",
-          "pos": "verb",
-          "example": "The support team will resolve the issue.",
-          "source": "TOEIC-style · original example"
-        }
-      ],
-      "news": [
-        {
-          "title": "Interest rates hiked to 4% in first increase in over three years",
-          "url": "https://www.bbc.co.uk/news/articles/ck5ynw45jrgqo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 05 Nov 2026 17:09:55 GMT"
-        },
-        {
-          "title": "Faisal Islam: How high will interest rates go?",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5y0y37gv3o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 05 Nov 2026 13:17:10 GMT"
-        },
-        {
-          "title": "Three ways the interest rate rise could affect you",
-          "url": "https://www.bbc.co.uk/news/articles/cx4g1q3vlp62o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 05 Nov 2026 13:08:30 GMT"
-        },
-        {
-          "title": "Nvidia and SpaceX lose billions in market value as tech and AI stocks plummet",
-          "url": "https://www.bbc.co.uk/news/articles/cmn04705rd8jo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 05 Nov 2026 21:25:57 GMT"
-        },
-        {
-          "title": "Drunk and dangerous e-bike riders face on-the-spot fines under crackdown",
-          "url": "https://www.bbc.co.uk/news/articles/cmze4zk4d789o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 05 Nov 2026 15:27:09 GMT"
-        },
-        {
-          "title": "Graduates are managing AI - but are they learning much else?",
-          "url": "https://www.bbc.co.uk/news/articles/c820vz6wyp65o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 04 Nov 2026 00:04:35 GMT"
-        }
-      ],
-      "newsOk": true,
-      "dictionaryOk": false,
-      "officialOk": false,
-      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
-      "scheduled": true
     }
   },
-  "updatedAt": "2026-12-05T22:27:28.930Z"
+  "updatedAt": "2026-12-06T22:28:02.787Z"
 }
