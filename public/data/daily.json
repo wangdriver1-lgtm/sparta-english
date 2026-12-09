@@ -1,9 +1,94 @@
 {
   "schemaVersion": 1,
   "sets": {
+    "2026-12-10": {
+      "day": "2026-12-10",
+      "updatedAt": "2026-12-09T01:26:35.490Z",
+      "words": [
+        {
+          "word": "accurate",
+          "meaning": "正確的",
+          "pos": "adjective",
+          "example": "We need accurate figures for the report.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "brief",
+          "meaning": "簡短的",
+          "pos": "adjective",
+          "example": "The director gave a brief introduction.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "compliance",
+          "meaning": "遵守",
+          "pos": "noun",
+          "example": "The audit checks compliance with safety rules.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "decline",
+          "meaning": "下降",
+          "pos": "noun",
+          "example": "Sales showed a slight decline in July.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "eligible",
+          "meaning": "符合資格的",
+          "pos": "adjective",
+          "example": "Full-time staff are eligible for this benefit.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "forecast",
+          "meaning": "預測",
+          "pos": "noun",
+          "example": "The latest forecast suggests strong demand.",
+          "source": "TOEIC-style · original example"
+        }
+      ],
+      "news": [
+        {
+          "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 00:00:11 GMT"
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 18:58:15 GMT"
+        },
+        {
+          "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+          "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 13:37:16 GMT"
+        },
+        {
+          "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+          "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 15:47:05 GMT"
+        },
+        {
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 17:47:05 GMT"
+        },
+        {
+          "title": "A resurgence for the soap that grows on trees",
+          "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 00:00:08 GMT"
+        }
+      ],
+      "newsOk": true,
+      "dictionaryOk": false,
+      "officialOk": false,
+      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
+      "scheduled": true
+    },
     "2026-12-09": {
       "day": "2026-12-09",
-      "updatedAt": "2026-12-08T04:37:10.265Z",
+      "updatedAt": "2026-12-09T01:26:35.490Z",
       "words": [
         {
           "word": "recruit",
@@ -50,34 +135,34 @@
       ],
       "news": [
         {
-          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 01:09:29 GMT"
+          "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 00:00:11 GMT"
         },
         {
-          "title": "UK social media ban for under-16s to start on 26 May",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 22:30:03 GMT"
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 18:58:15 GMT"
         },
         {
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 21:16:30 GMT"
+          "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+          "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 13:37:16 GMT"
         },
         {
-          "title": "Moment French billionaire is slapped in the face as he arrives at court",
-          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 08 Dec 2026 02:05:35 GMT"
+          "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+          "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 15:47:05 GMT"
         },
         {
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 14:50:45 GMT"
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 08 Dec 2026 17:47:05 GMT"
         },
         {
-          "title": "Warning ticket prices will rise if more budget airlines collapse",
-          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 07 Dec 2026 09:09:20 GMT"
+          "title": "A resurgence for the soap that grows on trees",
+          "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 09 Dec 2026 00:00:08 GMT"
         }
       ],
       "newsOk": true,
@@ -2635,92 +2720,7 @@
       "officialOk": false,
       "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
       "scheduled": true
-    },
-    "2026-11-08": {
-      "day": "2026-11-08",
-      "updatedAt": "2026-11-07T19:36:17.385Z",
-      "words": [
-        {
-          "word": "candidate",
-          "meaning": "候選人",
-          "pos": "noun",
-          "example": "Each candidate will attend an interview.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "deliver",
-          "meaning": "交付",
-          "pos": "verb",
-          "example": "We deliver orders within three working days.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "estimate",
-          "meaning": "估計",
-          "pos": "noun",
-          "example": "Please provide a cost estimate.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "feedback",
-          "meaning": "回饋",
-          "pos": "noun",
-          "example": "Customer feedback helps us improve.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "guarantee",
-          "meaning": "保證",
-          "pos": "verb",
-          "example": "We guarantee a response within two days.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "headquarters",
-          "meaning": "總部",
-          "pos": "noun",
-          "example": "The headquarters are located in Taipei.",
-          "source": "TOEIC-style · original example"
-        }
-      ],
-      "news": [
-        {
-          "title": "AI stocks climb after trillions wiped from market values",
-          "url": "https://www.bbc.co.uk/news/articles/c35ynnpzdq51o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 06 Nov 2026 21:06:25 GMT"
-        },
-        {
-          "title": "Why the US midterms sparked an AI stock selloff",
-          "url": "https://www.bbc.co.uk/news/articles/crlykkzwwpydo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 06 Nov 2026 18:32:16 GMT"
-        },
-        {
-          "title": "How does it affect me if share prices fall?",
-          "url": "https://www.bbc.co.uk/news/articles/c33zdz2m1e2o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 06 Nov 2026 09:21:50 GMT"
-        },
-        {
-          "title": "Why smoky bacon crisps threaten to reignite rows over EU rules",
-          "url": "https://www.bbc.co.uk/news/articles/cm1dwwqrr1kvo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 06 Nov 2026 17:19:38 GMT"
-        },
-        {
-          "title": "Elon Musk appears to signal the end of the road for Cybertruck",
-          "url": "https://www.bbc.co.uk/news/articles/cq1j33w7d232o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 06 Nov 2026 21:49:50 GMT"
-        },
-        {
-          "title": "The engine parts that 'fight the laws of the universe'",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9lmp1pyyxo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 06 Nov 2026 00:06:06 GMT"
-        }
-      ],
-      "newsOk": true,
-      "dictionaryOk": false,
-      "officialOk": false,
-      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
-      "scheduled": true
     }
   },
-  "updatedAt": "2026-12-08T04:37:10.265Z"
+  "updatedAt": "2026-12-09T01:26:35.490Z"
 }
