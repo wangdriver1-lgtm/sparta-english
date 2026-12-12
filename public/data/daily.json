@@ -1,9 +1,94 @@
 {
   "schemaVersion": 1,
   "sets": {
+    "2026-12-13": {
+      "day": "2026-12-13",
+      "updatedAt": "2026-12-12T07:49:58.827Z",
+      "words": [
+        {
+          "word": "allocate",
+          "meaning": "分配",
+          "pos": "verb",
+          "example": "We need to allocate more time to staff training.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "deadline",
+          "meaning": "截止日期",
+          "pos": "noun",
+          "example": "The deadline for applications is Friday.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "negotiate",
+          "meaning": "協商",
+          "pos": "verb",
+          "example": "Our team will negotiate a new delivery contract.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "revenue",
+          "meaning": "營收",
+          "pos": "noun",
+          "example": "The company reported higher revenue this quarter.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "efficient",
+          "meaning": "有效率的",
+          "pos": "adjective",
+          "example": "An efficient booking system saves time.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "confirm",
+          "meaning": "確認",
+          "pos": "verb",
+          "example": "Please confirm your attendance by tomorrow.",
+          "source": "TOEIC-style · original example"
+        }
+      ],
+      "news": [
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 07:37:42 GMT"
+        },
+        {
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 21:49:15 GMT"
+        },
+        {
+          "title": "UK economy stalls in October but overall growth robust",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 10:07:51 GMT"
+        },
+        {
+          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+          "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 13:47:05 GMT"
+        },
+        {
+          "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+          "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 00:01:36 GMT"
+        },
+        {
+          "title": "Why packaging is becoming collectable",
+          "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 00:02:31 GMT"
+        }
+      ],
+      "newsOk": true,
+      "dictionaryOk": false,
+      "officialOk": false,
+      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
+      "scheduled": true
+    },
     "2026-12-12": {
       "day": "2026-12-12",
-      "updatedAt": "2026-12-11T07:47:26.776Z",
+      "updatedAt": "2026-12-12T07:49:58.827Z",
       "words": [
         {
           "word": "renew",
@@ -50,29 +135,29 @@
       ],
       "news": [
         {
-          "title": "UK economy stalls in October but overall growth robust, says ONS",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 12 Dec 2026 07:37:42 GMT"
+        },
+        {
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "published": "Fri, 11 Dec 2026 21:49:15 GMT"
+        },
+        {
+          "title": "UK economy stalls in October but overall growth robust",
           "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 07:41:25 GMT"
+          "published": "Fri, 11 Dec 2026 10:07:51 GMT"
         },
         {
           "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
           "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 00:00:21 GMT"
+          "published": "Fri, 11 Dec 2026 13:47:05 GMT"
         },
         {
-          "title": "Should you always go to work socials?",
+          "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
           "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
           "published": "Fri, 11 Dec 2026 00:01:36 GMT"
-        },
-        {
-          "title": "What GWR renationalisation means for passengers",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 06:20:05 GMT"
-        },
-        {
-          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 11 Dec 2026 02:42:20 GMT"
         },
         {
           "title": "Why packaging is becoming collectable",
@@ -2635,92 +2720,7 @@
       "officialOk": false,
       "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
       "scheduled": true
-    },
-    "2026-11-11": {
-      "day": "2026-11-11",
-      "updatedAt": "2026-11-10T21:24:33.501Z",
-      "words": [
-        {
-          "word": "vacancy",
-          "meaning": "職缺",
-          "pos": "noun",
-          "example": "There is a vacancy in the sales department.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "warranty",
-          "meaning": "保固",
-          "pos": "noun",
-          "example": "The device comes with a two-year warranty.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "authorize",
-          "meaning": "授權",
-          "pos": "verb",
-          "example": "Only a manager can authorize the payment.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "capacity",
-          "meaning": "容量；能力",
-          "pos": "noun",
-          "example": "The factory is operating at full capacity.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "distribute",
-          "meaning": "分發",
-          "pos": "verb",
-          "example": "Please distribute these documents before the meeting.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "evaluate",
-          "meaning": "評量",
-          "pos": "verb",
-          "example": "We evaluate employee performance every year.",
-          "source": "TOEIC-style · original example"
-        }
-      ],
-      "news": [
-        {
-          "title": "Nvidia hires major New York law firm to investigate Jensen Huang affair",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wvwwl3x0go?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 10 Nov 2026 21:06:04 GMT"
-        },
-        {
-          "title": "Claude chatbot maker set for $1.3tn stock market debut despite 'catastrophic' AI warning",
-          "url": "https://www.bbc.co.uk/news/articles/crpdgd723x2zo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 10 Nov 2026 17:56:12 GMT"
-        },
-        {
-          "title": "Sales of tinned food and bottled water jump after 'Be Ready' campaign launch",
-          "url": "https://www.bbc.co.uk/news/articles/cqev3vl4ek33o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 10 Nov 2026 15:10:20 GMT"
-        },
-        {
-          "title": "US inflation higher than expected in October - here's what is happening with prices",
-          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 10 Nov 2026 14:45:46 GMT"
-        },
-        {
-          "title": "Kim Kardashian's Skims offers refunds for $148 advent calendar after backlash",
-          "url": "https://www.bbc.co.uk/news/articles/cqp8g8p53x6ko?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 10 Nov 2026 17:04:55 GMT"
-        },
-        {
-          "title": "I took Vinted to court to get my money back",
-          "url": "https://www.bbc.co.uk/news/articles/cm369e3l15lwo?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 10 Nov 2026 00:27:37 GMT"
-        }
-      ],
-      "newsOk": true,
-      "dictionaryOk": false,
-      "officialOk": false,
-      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
-      "scheduled": true
     }
   },
-  "updatedAt": "2026-12-11T07:47:26.776Z"
+  "updatedAt": "2026-12-12T07:49:58.827Z"
 }
