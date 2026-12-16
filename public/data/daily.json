@@ -1,9 +1,94 @@
 {
   "schemaVersion": 1,
   "sets": {
+    "2026-12-18": {
+      "day": "2026-12-18",
+      "updatedAt": "2026-12-16T22:45:13.613Z",
+      "words": [
+        {
+          "word": "incentive",
+          "meaning": "獎勵；誘因",
+          "pos": "noun",
+          "example": "The company offers a travel incentive.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "justify",
+          "meaning": "證明合理",
+          "pos": "verb",
+          "example": "We need evidence to justify the expense.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "launch",
+          "meaning": "推出",
+          "pos": "verb",
+          "example": "The team will launch a new service.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "merger",
+          "meaning": "合併",
+          "pos": "noun",
+          "example": "The merger will create a larger company.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "notify",
+          "meaning": "通知",
+          "pos": "verb",
+          "example": "Please notify us of any changes.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "objective",
+          "meaning": "目標",
+          "pos": "noun",
+          "example": "Our main objective is to improve quality.",
+          "source": "TOEIC-style · original example"
+        }
+      ],
+      "news": [
+        {
+          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 22:33:13 GMT"
+        },
+        {
+          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 09:11:30 GMT"
+        },
+        {
+          "title": "What is happening to UK prices?",
+          "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 12:28:25 GMT"
+        },
+        {
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 21:15:58 GMT"
+        },
+        {
+          "title": "New BBC licence fee plan for every household set out by culture secretary",
+          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 21:27:42 GMT"
+        },
+        {
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 15 Dec 2026 00:03:13 GMT"
+        }
+      ],
+      "newsOk": true,
+      "dictionaryOk": false,
+      "officialOk": false,
+      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
+      "scheduled": true
+    },
     "2026-12-17": {
       "day": "2026-12-17",
-      "updatedAt": "2026-12-16T07:27:33.520Z",
+      "updatedAt": "2026-12-16T22:45:13.613Z",
       "words": [
         {
           "word": "candidate",
@@ -50,34 +135,34 @@
       ],
       "news": [
         {
-          "title": "Government to propose £150 fee on all households to fund BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 05:59:53 GMT"
+          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 22:33:13 GMT"
         },
         {
-          "title": "The key questions Lutnick could face over Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 05:55:59 GMT"
+          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 09:11:30 GMT"
         },
         {
-          "title": "Tesco plans grocery deliveries by drone",
-          "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 00:16:03 GMT"
+          "title": "What is happening to UK prices?",
+          "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 12:28:25 GMT"
         },
         {
-          "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-          "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 03:00:46 GMT"
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 21:15:58 GMT"
+        },
+        {
+          "title": "New BBC licence fee plan for every household set out by culture secretary",
+          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+          "published": "Wed, 16 Dec 2026 21:27:42 GMT"
         },
         {
           "title": "Will the Nvidia scandal help rival chip makers?",
           "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
           "published": "Tue, 15 Dec 2026 00:03:13 GMT"
-        },
-        {
-          "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 13:07:23 GMT"
         }
       ],
       "newsOk": true,
@@ -2635,92 +2720,7 @@
       "officialOk": false,
       "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
       "scheduled": true
-    },
-    "2026-11-16": {
-      "day": "2026-11-16",
-      "updatedAt": "2026-11-15T20:31:48.395Z",
-      "words": [
-        {
-          "word": "renew",
-          "meaning": "續約",
-          "pos": "verb",
-          "example": "You can renew your membership online.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "sustainable",
-          "meaning": "永續的",
-          "pos": "adjective",
-          "example": "We are investing in sustainable transport.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "turnover",
-          "meaning": "營業額；人員流動率",
-          "pos": "noun",
-          "example": "Staff turnover decreased after the policy change.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "upgrade",
-          "meaning": "升級",
-          "pos": "verb",
-          "example": "We need to upgrade our booking software.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "venue",
-          "meaning": "場地",
-          "pos": "noun",
-          "example": "The venue is close to the train station.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "workforce",
-          "meaning": "勞動人口；員工",
-          "pos": "noun",
-          "example": "The workforce will receive additional training.",
-          "source": "TOEIC-style · original example"
-        }
-      ],
-      "news": [
-        {
-          "title": "Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 15 Nov 2026 14:56:21 GMT"
-        },
-        {
-          "title": "Minister backs legal right to job support for young people",
-          "url": "https://www.bbc.co.uk/news/articles/cqr7gn1zmlj1o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 15 Nov 2026 13:06:15 GMT"
-        },
-        {
-          "title": "Beauty advent calendars can cost hundreds but are they value for money?",
-          "url": "https://www.bbc.co.uk/news/articles/cqn83l442724o?at_medium=RSS&at_campaign=rss",
-          "published": "Sun, 15 Nov 2026 00:01:07 GMT"
-        },
-        {
-          "title": "How the Jensen Huang scandal created a headache for business-friendly Singapore",
-          "url": "https://www.bbc.co.uk/news/articles/ck1exevgql4qo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 13 Nov 2026 23:00:31 GMT"
-        },
-        {
-          "title": "Microsoft says services fully restored after day-long global outage",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrg51rkz09o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 14 Nov 2026 06:42:27 GMT"
-        },
-        {
-          "title": "Heat pumps: How much heat does your home really need?",
-          "url": "https://www.bbc.co.uk/news/articles/cqy43zk3kk04o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 13 Nov 2026 09:29:25 GMT"
-        }
-      ],
-      "newsOk": true,
-      "dictionaryOk": false,
-      "officialOk": false,
-      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
-      "scheduled": true
     }
   },
-  "updatedAt": "2026-12-16T07:27:33.520Z"
+  "updatedAt": "2026-12-16T22:45:13.613Z"
 }
