@@ -1,9 +1,94 @@
 {
   "schemaVersion": 1,
   "sets": {
+    "2026-12-19": {
+      "day": "2026-12-19",
+      "updatedAt": "2026-12-17T19:56:58.741Z",
+      "words": [
+        {
+          "word": "participate",
+          "meaning": "參與",
+          "pos": "verb",
+          "example": "All employees can participate in the workshop.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "qualified",
+          "meaning": "合格的",
+          "pos": "adjective",
+          "example": "We need a qualified engineer.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "reimburse",
+          "meaning": "償還；報銷",
+          "pos": "verb",
+          "example": "The company will reimburse travel expenses.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "strategy",
+          "meaning": "策略",
+          "pos": "noun",
+          "example": "Our strategy focuses on customer service.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "temporary",
+          "meaning": "暫時的",
+          "pos": "adjective",
+          "example": "This is a temporary arrangement.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "update",
+          "meaning": "更新",
+          "pos": "verb",
+          "example": "Please update your contact details.",
+          "source": "TOEIC-style · original example"
+        }
+      ],
+      "news": [
+        {
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 15:34:08 GMT"
+        },
+        {
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 14:04:59 GMT"
+        },
+        {
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 19:29:17 GMT"
+        },
+        {
+          "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+          "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 12:02:26 GMT"
+        },
+        {
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 14:03:48 GMT"
+        },
+        {
+          "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+          "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 13:43:08 GMT"
+        }
+      ],
+      "newsOk": true,
+      "dictionaryOk": false,
+      "officialOk": false,
+      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
+      "scheduled": true
+    },
     "2026-12-18": {
       "day": "2026-12-18",
-      "updatedAt": "2026-12-16T22:45:13.613Z",
+      "updatedAt": "2026-12-17T19:56:58.741Z",
       "words": [
         {
           "word": "incentive",
@@ -50,34 +135,34 @@
       ],
       "news": [
         {
-          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 22:33:13 GMT"
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 15:34:08 GMT"
         },
         {
-          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 09:11:30 GMT"
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 14:04:59 GMT"
         },
         {
-          "title": "What is happening to UK prices?",
-          "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 12:28:25 GMT"
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 19:29:17 GMT"
         },
         {
-          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 21:15:58 GMT"
+          "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+          "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 12:02:26 GMT"
         },
         {
-          "title": "New BBC licence fee plan for every household set out by culture secretary",
-          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 16 Dec 2026 21:27:42 GMT"
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 14:03:48 GMT"
         },
         {
-          "title": "Will the Nvidia scandal help rival chip makers?",
-          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-          "published": "Tue, 15 Dec 2026 00:03:13 GMT"
+          "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+          "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 17 Dec 2026 13:43:08 GMT"
         }
       ],
       "newsOk": true,
@@ -2635,92 +2720,7 @@
       "officialOk": false,
       "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
       "scheduled": true
-    },
-    "2026-11-17": {
-      "day": "2026-11-17",
-      "updatedAt": "2026-11-16T23:50:03.171Z",
-      "words": [
-        {
-          "word": "allocate",
-          "meaning": "分配",
-          "pos": "verb",
-          "example": "We need to allocate more time to staff training.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "deadline",
-          "meaning": "截止日期",
-          "pos": "noun",
-          "example": "The deadline for applications is Friday.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "negotiate",
-          "meaning": "協商",
-          "pos": "verb",
-          "example": "Our team will negotiate a new delivery contract.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "revenue",
-          "meaning": "營收",
-          "pos": "noun",
-          "example": "The company reported higher revenue this quarter.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "efficient",
-          "meaning": "有效率的",
-          "pos": "adjective",
-          "example": "An efficient booking system saves time.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "confirm",
-          "meaning": "確認",
-          "pos": "verb",
-          "example": "Please confirm your attendance by tomorrow.",
-          "source": "TOEIC-style · original example"
-        }
-      ],
-      "news": [
-        {
-          "title": "California sues OpenAI over Hugging Face attack",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4xv2mxglo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 16 Nov 2026 23:12:24 GMT"
-        },
-        {
-          "title": "Nvidia dismisses 'Bring Jensen Back' campaign as Trump backs effort to reinstate ex CEO",
-          "url": "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 16 Nov 2026 22:21:27 GMT"
-        },
-        {
-          "title": "Create more jobs for under-25s by cutting National Insurance, key report urges",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9dzmj514ko?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 16 Nov 2026 13:19:33 GMT"
-        },
-        {
-          "title": "Faisal Islam: What's in the Brexit reset food deal and are there trade-offs?",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 16 Nov 2026 15:40:16 GMT"
-        },
-        {
-          "title": "Customers report service outages at major US banks",
-          "url": "https://www.bbc.co.uk/news/articles/cj752wvqneq6o?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 16 Nov 2026 23:15:21 GMT"
-        },
-        {
-          "title": "Intel sued by investors after PC sales slump hits share price",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p42p288do?at_medium=RSS&at_campaign=rss",
-          "published": "Mon, 16 Nov 2026 03:04:01 GMT"
-        }
-      ],
-      "newsOk": true,
-      "dictionaryOk": false,
-      "officialOk": false,
-      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
-      "scheduled": true
     }
   },
-  "updatedAt": "2026-12-16T22:45:13.613Z"
+  "updatedAt": "2026-12-17T19:56:58.741Z"
 }
