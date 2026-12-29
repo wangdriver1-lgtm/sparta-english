@@ -1,9 +1,94 @@
 {
   "schemaVersion": 1,
   "sets": {
+    "2026-12-31": {
+      "day": "2026-12-31",
+      "updatedAt": "2026-12-29T21:54:43.034Z",
+      "words": [
+        {
+          "word": "incentive",
+          "meaning": "獎勵；誘因",
+          "pos": "noun",
+          "example": "The company offers a travel incentive.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "justify",
+          "meaning": "證明合理",
+          "pos": "verb",
+          "example": "We need evidence to justify the expense.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "launch",
+          "meaning": "推出",
+          "pos": "verb",
+          "example": "The team will launch a new service.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "merger",
+          "meaning": "合併",
+          "pos": "noun",
+          "example": "The merger will create a larger company.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "notify",
+          "meaning": "通知",
+          "pos": "verb",
+          "example": "Please notify us of any changes.",
+          "source": "TOEIC-style · original example"
+        },
+        {
+          "word": "objective",
+          "meaning": "目標",
+          "pos": "noun",
+          "example": "Our main objective is to improve quality.",
+          "source": "TOEIC-style · original example"
+        }
+      ],
+      "news": [
+        {
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 16:18:28 GMT"
+        },
+        {
+          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 09:25:52 GMT"
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 08:29:23 GMT"
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 03:37:58 GMT"
+        },
+        {
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 19:16:26 GMT"
+        },
+        {
+          "title": "Boxing Day sales footfall down 11% year on year",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 18:08:04 GMT"
+        }
+      ],
+      "newsOk": true,
+      "dictionaryOk": false,
+      "officialOk": false,
+      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
+      "scheduled": true
+    },
     "2026-12-30": {
       "day": "2026-12-30",
-      "updatedAt": "2026-12-29T00:17:12.900Z",
+      "updatedAt": "2026-12-29T21:54:43.034Z",
       "words": [
         {
           "word": "candidate",
@@ -50,6 +135,11 @@
       ],
       "news": [
         {
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "published": "Tue, 29 Dec 2026 16:18:28 GMT"
+        },
+        {
           "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
           "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
           "published": "Mon, 28 Dec 2026 09:25:52 GMT"
@@ -73,11 +163,6 @@
           "title": "Boxing Day sales footfall down 11% year on year",
           "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
           "published": "Sat, 26 Dec 2026 18:08:04 GMT"
-        },
-        {
-          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-          "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 09:50:53 GMT"
         }
       ],
       "newsOk": true,
@@ -2635,92 +2720,7 @@
       "officialOk": false,
       "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
       "scheduled": true
-    },
-    "2026-11-29": {
-      "day": "2026-11-29",
-      "updatedAt": "2026-11-28T22:14:45.527Z",
-      "words": [
-        {
-          "word": "renew",
-          "meaning": "續約",
-          "pos": "verb",
-          "example": "You can renew your membership online.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "sustainable",
-          "meaning": "永續的",
-          "pos": "adjective",
-          "example": "We are investing in sustainable transport.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "turnover",
-          "meaning": "營業額；人員流動率",
-          "pos": "noun",
-          "example": "Staff turnover decreased after the policy change.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "upgrade",
-          "meaning": "升級",
-          "pos": "verb",
-          "example": "We need to upgrade our booking software.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "venue",
-          "meaning": "場地",
-          "pos": "noun",
-          "example": "The venue is close to the train station.",
-          "source": "TOEIC-style · original example"
-        },
-        {
-          "word": "workforce",
-          "meaning": "勞動人口；員工",
-          "pos": "noun",
-          "example": "The workforce will receive additional training.",
-          "source": "TOEIC-style · original example"
-        }
-      ],
-      "news": [
-        {
-          "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-          "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 26 Nov 2026 19:55:58 GMT"
-        },
-        {
-          "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-          "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 27 Nov 2026 00:58:49 GMT"
-        },
-        {
-          "title": "UK to pay 'participation' fee to deliver EU deals",
-          "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 26 Nov 2026 23:17:12 GMT"
-        },
-        {
-          "title": "Asia made a big AI bet on Nvidia. What happens now?",
-          "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-          "published": "Thu, 26 Nov 2026 23:08:12 GMT"
-        },
-        {
-          "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 27 Nov 2026 10:10:36 GMT"
-        },
-        {
-          "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 27 Nov 2026 00:02:19 GMT"
-        }
-      ],
-      "newsOk": true,
-      "dictionaryOk": false,
-      "officialOk": false,
-      "officialUrl": "https://www.ets.org/toeic/about/listening-reading.html",
-      "scheduled": true
     }
   },
-  "updatedAt": "2026-12-29T00:17:12.900Z"
+  "updatedAt": "2026-12-29T21:54:43.034Z"
 }
